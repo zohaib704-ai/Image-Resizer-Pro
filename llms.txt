@@ -1,0 +1,30 @@
+# ImageResizer Pro
+
+> A privacy-first, browser-based image workshop offering 10 free tools for editing, compressing, and reading text from photos without uploading files to a server.
+
+ImageResizer Pro is a static site that runs entirely on the client side using JavaScript (Canvas API, Cropper.js, Tesseract.js). It is designed for users who need quick image adjustments, file size reduction, or OCR (Optical Character Recognition) without sacrificing privacy. The site is ad-supported and requires no account or signup.
+
+## Core Tools (Landing Page)
+- [ImageResizer Pro Tools](https://image-resizer-pro.pages.dev/): The main workspace where all 10 tools are accessible. Upload an image once to use Enhance, Filters, Rotate & Flip, Crop, Resize, Compress, Add Text, Read Text, Camera, and Google Lens in a single session.
+
+## Guides & Tutorials
+- [Guides Index](https://image-resizer-pro.pages.dev/guide/): A complete list of step-by-step guides for every tool, explaining what each does, when to use it, and how to get the best result.
+- [Enhance Guide](https://image-resizer-pro.pages.dev/guide/enhance.html): How to adjust brightness, contrast, saturation, warmth, clarity, and denoise to fix almost any photo.
+- [Filters Guide](https://image-resizer-pro.pages.dev/guide/filters.html): How to apply 10 one-tap presets (B&W, Sepia, Vivid, Fade, Invert, Blur, etc.) and layer them with Enhance.
+- [Rotate & Flip Guide](https://image-resizer-pro.pages.dev/guide/rotate-flip.html): How to fix sideways phone shots, mirrored selfies, and upside-down scans in one click.
+- [Crop Guide](https://image-resizer-pro.pages.dev/guide/crop.html): How to drag handles, lock to ratios (1:1, 4:5, 16:9, 9:16), and commit a crop.
+- [Resize Guide](https://image-resizer-pro.pages.dev/guide/resize.html): How to set exact pixel dimensions with aspect-ratio lock to avoid distortion.
+- [Compress Guide](https://image-resizer-pro.pages.dev/guide/compress.html): How to reduce file size by choosing JPEG, WebP, or PNG and adjusting the quality slider.
+- [Add Text Guide](https://image-resizer-pro.pages.dev/guide/add-text.html): How to overlay captions, watermarks, or memes with full control over size, color, and position.
+- [OCR Guide](https://image-resizer-pro.pages.dev/guide/ocr.html): How to extract printed text from any image in 8 languages using Tesseract.js, entirely in the browser.
+- [Camera Guide](https://image-resizer-pro.pages.dev/guide/camera.html): How to shoot directly in the browser with 1×–10× zoom and land the shot straight in the editor.
+- [Google Lens Guide](https://image-resizer-pro.pages.dev/guide/lens.html): How to download an edited image and hand it off to Google Lens for reverse image search.
+
+## About & Policies
+- [About](https://image-resizer-pro.pages.dev/about.html): Why the site exists, the tech stack (Canvas, Cropper.js, Tesseract.js), and the privacy-first philosophy.
+- [Contact](https://image-resizer-pro.pages.dev/contact.html): How to send feedback, bug reports, or feature requests via the Formspree-powered form.
+- [Privacy Policy](https://image-resizer-pro.pages.dev/privacy.html): Details on local processing, third-party libraries (Cropper, Tesseract, Formspree, Google Fonts), and advertising cookies.
+- [Terms of Service](https://image-resizer-pro.pages.dev/terms.html): The terms governing use of the free tools, acceptable use, and liability limitations.
+
+## Optional
+- [Sitemap](https://image-resizer-pro.pages.dev/sitemap.xml): A complete XML index of all 16 URLs on the site, including legal pages and all guide articles.
