@@ -1344,3 +1344,17 @@ body.private-mode::after {
     letter-spacing: 0.05em;
     z-index: 9999;
 }
+
+.private-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--ink-3);
+    cursor: pointer;
+    padding: 6px 10px;
+    border: 1px solid var(--rule);
+    margin-left: 12px;
+}
+.private-toggle input { margin: 0; }
