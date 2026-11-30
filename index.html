@@ -346,6 +346,38 @@
 </div>
 </div>
 
+  <!-- BATCH -->
+<div class="tool-panel" data-tool="batch">
+<div class="panel-head">
+<div class="panel-title"><h3>Batch Compress</h3><small>Multiple files</small></div>
+<button class="panel-close" data-close>Close</button>
+</div>
+<div class="panel-body">
+<p class="hint">Select multiple images, pick a quality, and compress them all in memory. Compare sizes before you save.</p>
+<input type="file" id="batchFileInput" accept="image/*" multiple hidden>
+<button class="btn btn-primary" id="batchAddBtn" style="width:100%;margin-bottom:16px;">+ Add Images</button>
+
+<div class="ctrl"><label>Quality <span class="val" id="v-batchQuality">80%</span></label><input type="range" id="batchQuality" min="10" max="100" value="80"></div>
+<div class="ctrl"><label>Format</label>
+<select id="batchFormat">
+<option value="image/jpeg">JPEG</option>
+<option value="image/webp">WEBP</option>
+<option value="image/png">PNG</option>
+</select>
+</div>
+
+<div class="batch-stats mono" id="batchStats"></div>
+<div class="batch-list" id="batchList"></div>
+
+<div class="panel-apply">
+<button class="btn btn-primary" id="batchCompressBtn">Compress All</button>
+<button class="ws-btn" id="batchDownloadBtn">↓ Download All</button>
+<button class="ws-btn" id="batchClearBtn">Clear</button>
+</div>
+</div>
+</div>
+
+
 <!-- LENS -->
 <div class="tool-panel" data-tool="lens">
 <div class="panel-head">
@@ -362,13 +394,13 @@
 </div>
 </div>
 
-
-</div><!-- /#toolPanels -->
-
 <div class="tool-card" data-open="batch" role="button" tabindex="0">
 <span class="tool-num">11</span><span class="tool-icon">⧉</span><span class="tool-name">Batch Compress</span><span class="tool-desc">Compress multiple images at once with live size comparison.</span>
 <span class="tool-arrow">→</span>
 </div>
+
+</div><!-- /#toolPanels -->
+
   
 </div>
 </section>
@@ -437,36 +469,6 @@
 </div>
 </div>
 
-<!-- BATCH -->
-<div class="tool-panel" data-tool="batch">
-<div class="panel-head">
-<div class="panel-title"><h3>Batch Compress</h3><small>Multiple files</small></div>
-<button class="panel-close" data-close>Close</button>
-</div>
-<div class="panel-body">
-<p class="hint">Select multiple images, pick a quality, and compress them all in memory. Compare sizes before you save.</p>
-<input type="file" id="batchFileInput" accept="image/*" multiple hidden>
-<button class="btn btn-primary" id="batchAddBtn" style="width:100%;margin-bottom:16px;">+ Add Images</button>
-
-<div class="ctrl"><label>Quality <span class="val" id="v-batchQuality">80%</span></label><input type="range" id="batchQuality" min="10" max="100" value="80"></div>
-<div class="ctrl"><label>Format</label>
-<select id="batchFormat">
-<option value="image/jpeg">JPEG</option>
-<option value="image/webp">WEBP</option>
-<option value="image/png">PNG</option>
-</select>
-</div>
-
-<div class="batch-stats mono" id="batchStats"></div>
-<div class="batch-list" id="batchList"></div>
-
-<div class="panel-apply">
-<button class="btn btn-primary" id="batchCompressBtn">Compress All</button>
-<button class="ws-btn" id="batchDownloadBtn">↓ Download All</button>
-<button class="ws-btn" id="batchClearBtn">Clear</button>
-</div>
-</div>
-</div>
 
 </section>
 
