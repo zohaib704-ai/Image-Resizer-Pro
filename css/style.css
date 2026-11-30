@@ -1280,3 +1280,40 @@ footer {
     border-color: var(--error);
     color: #fff;
 }
+
+
+/* ---------- CAMERA MODE BUTTONS ---------- */
+.cam-modes { flex-wrap: wrap; margin-bottom: 8px; }
+.cam-mode {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--paper);
+    padding: 8px 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.cam-mode:hover { background: rgba(255,255,255,0.15); }
+.cam-mode.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+}
+.shutter.recording {
+    background: var(--error);
+    border-color: var(--error);
+    animation: rec-pulse 1.2s infinite;
+}
+.shutter.recording::after {
+    content: "■";
+    color: #fff;
+    font-size: 1rem;
+}
+@keyframes rec-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
