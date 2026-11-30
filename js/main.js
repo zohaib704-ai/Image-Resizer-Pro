@@ -306,7 +306,21 @@ getCurrentDataURL() {
         }
     });
 });
-
+// Private Session toggle
+const privateToggle = document.getElementById('privateToggle');
+if (privateToggle) {
+    privateToggle.addEventListener('change', () => {
+        const on = privateToggle.checked;
+        document.body.classList.toggle('private-mode', on);
+        // Revoke all object URLs aggressively when turning on
+        if (on && window.Batch) {
+            Batch.files.forEach(f => {
+                URL.revokeObjectURL(f.preview);
+                if (f.outUrl) URL.revokeObjectURL(f.outUrl);
+            });
+        }
+    });
+}
         // Footer links with data-open
         document.querySelectorAll('a[data-open]').forEach(a => {
             a.addEventListener('click', (e) => {
