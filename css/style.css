@@ -1317,3 +1317,30 @@ footer {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.6; }
 }
+
+/* ---------- PRIVATE MODE ---------- */
+body.private-mode .ws-btn.primary[href$="download"],
+body.private-mode #downloadBtn,
+body.private-mode #applyCompress,
+body.private-mode #batchDownloadBtn,
+body.private-mode #lensDownload {
+    display: none !important;
+}
+body.private-mode #canvas {
+    pointer-events: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+body.private-mode::after {
+    content: "🔒 Private Session — downloads disabled";
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 8px 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    z-index: 9999;
+}
