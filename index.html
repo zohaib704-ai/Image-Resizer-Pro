@@ -307,6 +307,7 @@
 </div>
 </div>
 <div class="panel-body">
+<p class="hint">Drag a rectangle on the image to OCR just that region — or skip selecting to read the whole image.</p>
 <p class="hint">Extract text from any image. The engine runs locally — no image is uploaded.</p>
 <div class="ctrl"><label>Language</label>
 <select id="ocrLang">
@@ -322,6 +323,7 @@
 </div>
 <button class="btn btn-primary" id="ocrStart" style="width:100%;">Extract Text</button>
 <div class="ocr-progress" id="ocrProgress" style="display:none;">Loading…</div>
+<button class="ws-btn" id="ocrClearSel" style="margin-top:8px;" onclick="window._ocrClearRegion && window._ocrClearRegion()">Clear Selection</button>
 <div class="ctrl" style="margin-top:16px;"><label>Extracted Text</label><div class="ocr-result" id="ocrResult">(No text extracted yet)</div></div>
 <button class="ws-btn" id="ocrCopy" style="margin-top:12px;">Copy Text</button>
 </div>
