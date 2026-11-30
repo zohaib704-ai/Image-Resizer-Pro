@@ -512,10 +512,12 @@
 </footer>
 
 <!-- CAMERA MODAL -->
+<!-- CAMERA MODAL (UPDATED) -->
 <div class="modal" id="cameraModal">
 <div class="modal-inner">
 <div class="cam-topbar">
 <h3>Camera</h3>
+<span class="cam-badge" id="camModeBadge">Photo</span>
 <span class="cam-badge" id="camZoomBadge">1.0×</span>
 <button class="cam-close" id="camClose">✕</button>
 </div>
@@ -523,6 +525,14 @@
 <video id="camVideo" autoplay playsinline muted></video>
 </div>
 <div class="cam-bottom">
+<div class="zoom-row cam-modes">
+<button class="cam-mode active" data-mode="photo">Photo</button>
+<button class="cam-mode" data-mode="video">Video</button>
+<button class="cam-mode" data-mode="slowmo">Slow-Mo</button>
+<button class="cam-mode" data-mode="timelapse">Time-Lapse</button>
+<button class="cam-mode" data-mode="cinematic">Cinematic</button>
+<button class="cam-mode" data-mode="portrait">Portrait</button>
+</div>
 <div class="zoom-row">
 <button class="zoom-pill active" data-zoom="1">1×</button>
 <button class="zoom-pill" data-zoom="2">2×</button>
