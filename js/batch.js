@@ -174,7 +174,6 @@
             addBtn.addEventListener('click', () => fileInput.click());
             fileInput.addEventListener('change', async (e) => {
   const files = e.target.files;
-  console.log('Selected files:', files);
   e.target.value = '';
   if (files && files.length) await Batch.addFiles(files);
 });
