@@ -173,12 +173,12 @@
         if (addBtn && fileInput) {
             addBtn.addEventListener('click', () => fileInput.click());
             fileInput.addEventListener('change', async (e) => {
-                const files = e.target.files;
-               console.log(selected files);
-                e.target.value = '';
-                if (files && files.length) await Batch.addFiles(files);
-            });
-        }
+  const files = e.target.files;
+  console.log('Selected files:', files);
+  e.target.value = '';
+  if (files && files.length) await Batch.addFiles(files);
+});
+
 
         if (quality) {
             quality.addEventListener('input', () => {
