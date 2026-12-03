@@ -286,11 +286,15 @@
     }
 
     function sendVideoToEditor(url, blob) {
-        closeCamera();
-        // For now, land video in the batch-style viewer
-        alert('Video recorded: ' + Math.round(blob.size / 1024) + ' KB. Download not enabled in current build — see video export note.');
-        // Later: plug into video playback module
-    }
+    closeCamera();
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'recorded-video.webm';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+}
+
 
     // ---------- UI WIRING ----------
     document.addEventListener('DOMContentLoaded', () => {
