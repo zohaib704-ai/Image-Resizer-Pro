@@ -100,6 +100,16 @@
         },
 
         render() {
+            // Mobile debug banner
+            let dbg = document.getElementById('mobile-debug');
+            if (!dbg) {
+                dbg = document.createElement('div');
+                dbg.id = 'mobile-debug';
+                dbg.style.cssText = 'position:fixed;bottom:10px;left:10px;background:#000;color:#0f0;padding:8px 12px;z-index:99999;font-size:13px;border-radius:6px;';
+                document.body.appendChild(dbg);
+            }
+            dbg.textContent = `Files in array: ${this.files.length}`;
+
             const list = document.getElementById('batchList');
             const stats = document.getElementById('batchStats');
             if (!list) return;
@@ -173,9 +183,10 @@
         if (addBtn && fileInput) {
             addBtn.addEventListener('click', () => fileInput.click());
             fileInput.addEventListener('change', async (e) => {
-                const files = e.target.files;
+                alert('Selected files count: ' + (e.target.files ? e.target.files.length : 0));
+                const files = Array.from(e.target.files || []);
                 e.target.value = '';
-                if (files && files.length) await Batch.addFiles(files);
+                if (files.length) await Batch.addFiles(files);
             });
         }
 
