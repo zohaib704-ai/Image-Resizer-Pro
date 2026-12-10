@@ -471,22 +471,46 @@ nav {
     border-color: var(--ink);
 }
 
+:root {
+    --nav-h: 72px; /* set this to your real nav bar height */
+}
+
 .canvas-area {
-    background: var(--paper-2);
-    border: 1px solid var(--rule);
-    border-radius: 8px;
-    padding: 24px;
+    position: sticky;
+    top: calc(var(--nav-h) + 12px);
+    z-index: 10;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 340px;
-    max-height: 68vh;
+
+    min-height: 300px;
+    max-height: calc(100vh - var(--nav-h) - 40px);
+    margin: 24px 0;
+    padding: 20px;
+
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
     overflow: hidden;
-    margin-bottom: 24px;
-    margin-top: 60px;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+}
+
+.canvas-area canvas {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100vh - var(--nav-h) - 100px);
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    :root { --nav-h: 60px; }
+    .canvas-area {
+        padding: 12px;
+        min-height: 220px;
+        border-radius: 12px;
+    }
 }
 .canvas-area canvas {
     max-width: 100%;
