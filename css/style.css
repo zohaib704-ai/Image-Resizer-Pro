@@ -23,6 +23,7 @@
     --gold: #8b6f47;
     --success: #2f7d32;
     --error: #b12525;
+    --nav-h: 72px;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
