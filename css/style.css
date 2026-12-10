@@ -482,7 +482,9 @@ nav {
     max-height: 68vh;
     overflow: hidden;
     margin-bottom: 24px;
-    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 .canvas-area canvas {
     max-width: 100%;
