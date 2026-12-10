@@ -474,7 +474,7 @@ nav {
 .canvas-area {
     background: var(--paper-2);
     border: 1px solid var(--rule);
-    border-radius: 8 px;
+    border-radius: 8px;
     padding: 24px;
     display: flex;
     align-items: center;
