@@ -483,7 +483,7 @@ nav {
     overflow: hidden;
     margin-bottom: 24px;
     position: sticky;
-    top: 0;
+    top: 60;
     z-index: 10;
 }
 .canvas-area canvas {
