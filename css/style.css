@@ -483,6 +483,7 @@ nav {
     max-height: 68vh;
     overflow: hidden;
     margin-bottom: 24px;
+    margin-top: 60px;
     position: sticky;
     top: 0;
     z-index: 10;
