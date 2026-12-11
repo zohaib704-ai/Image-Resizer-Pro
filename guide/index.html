@@ -126,6 +126,134 @@
 </div>
 </main>
 
+
+<!-- FAQ -->
+<section class="section" id="faq">
+<div class="container">
+<div class="section-head">
+<div>
+<span class="section-num">02 / FAQ</span>
+<h2 class="section-title">Answers, briefly.</h2>
+</div>
+<p class="section-sub">Everything you might want to know before you upload your first image.</p>
+</div>
+
+<div class="faq-list">
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">01</span>
+<span class="faq-title">Do my images get uploaded to a server?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>No. Every tool runs entirely in your browser using JavaScript and WebAssembly. Your photos, videos, and documents never touch a server, and nothing is logged or stored. Close the tab and everything is gone.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">02</span>
+<span class="faq-title">Is ImageResizer Pro really free?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Yes. The site is supported by non-intrusive advertising, which keeps every tool free without accounts, paywalls, or watermarks. There is no premium tier — all 10 tools are available to everyone.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">03</span>
+<span class="faq-title">Which file formats can I upload and export?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Upload JPG, PNG, WEBP, GIF, and BMP. Export as JPEG, PNG, or WEBP from the Compress tool. Batch compression supports the same formats, and the export picker shows what is available before you commit.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">04</span>
+<span class="faq-title">What happens to my files when I close the tab?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>They disappear. Because no upload happens, nothing leaves your device — and since processing lives in volatile memory (Canvas, Blob URLs), closing the tab discards everything. Nothing persists on disk unless you explicitly download a result.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">05</span>
+<span class="faq-title">Does the OCR work on handwriting?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Not reliably. The Read Text tool uses Tesseract, which is trained on printed text — accuracy is 98%+ on clean scans and drops sharply on cursive. For printed text (receipts, forms, book pages, screenshots), it works well, especially after enhance and crop.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">06</span>
+<span class="faq-title">Why does the camera ask for permission?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>The Camera tool streams your device's camera directly into the browser to capture photos and video. Your browser will prompt once for permission. The stream is local — no frames are uploaded — and closing the camera stops the stream immediately.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">07</span>
+<span class="faq-title">Can I use these tools on my phone?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Yes. The whole site is responsive and every tool works in mobile browsers. Some features, like the camera and pinch-to-zoom, are actually better on a phone. The only exception is very large files (50 MB+) where device memory limits may apply.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">08</span>
+<span class="faq-title">Do the guides cover every tool?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Yes. Each of the 10 tools has a dedicated guide in the <a href="guide/index.html">Guides section</a> covering what it does, when to use it, step-by-step instructions, tips for best results, and common mistakes. Start with the Enhance guide if you are not sure which tool to pick first.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">09</span>
+<span class="faq-title">How is Google Lens different from the other tools?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Every other tool processes your image locally. Google Lens, by design, requires uploading the image to Google's servers — it is a visual search engine, not an editor. That is why the Lens tool helps you download your image first, then hand it off cleanly. If privacy is essential, skip it.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary class="faq-question">
+<span class="faq-num">10</span>
+<span class="faq-title">Can I use the site offline?</span>
+<span class="faq-icon" aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>Partially. The core HTML, CSS, and JavaScript load from the network the first time, and modern browsers cache them. After that, most tools work without a connection. Two exceptions need the internet: the OCR language model (downloaded on first use per language) and Google Lens.</p>
+</div>
+</details>
+
+</div>
+</div>
+</section>
+
 <footer>
 <div class="container">
 <div class="footer-grid">
